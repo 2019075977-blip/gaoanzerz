@@ -1,18 +1,22 @@
-# 高安二中新校区 3D 校园
+# Gaoan No.2 Middle School — Interactive 3D Campus
 
-江西省高安二中新校区的三维校园模型与可体验网页版，给校友看、给校友玩。
+An interactive 3D recreation of the new campus of Gaoan No.2 Middle School (Jiangxi, China), built for alumni to revisit their school in the browser.
 
-## 在线体验
+## Play online
 
 https://gaoanerzhong.pages.dev/
 
-## 内容
+Open the link in Chrome, Edge, or another modern browser, wait for loading to finish, then explore the campus. Works on phones and computers; a computer gives the best experience.
 
-- `gaoanerzhong-v2.html`：精细版 v2 单文件网页版，下载后浏览器打开即可体验
-- `campus.png` / `dezheng.png`：上色版渲染图（全校视角 / 德正楼视角）
-- Blender 模型源文件见 Releases 里的「上色最终版」压缩包（含 .blend、上色脚本与试错经验）
+## Downloads
 
-## 说明
+See the Releases page for the final version:
 
-- 校园布局与配色按实拍照片还原，个别细节可能与实景有出入，欢迎校友指正
-- 非商业项目，仅供校友交流怀旧
+- Game build (`default.html`): the playable campus experience. Download it and open it in a browser — no installation needed.
+- Blender build (`default.blend`): the campus model source file. Open it in Blender to view and edit the model. If textures are missing, use File > External Data > Find Missing Files and point it to the extracted folder.
+
+## About
+
+The campus layout and colors are recreated from real photos; some details may differ from the actual campus. Feedback and corrections from alumni are welcome.
+
+Non-commercial project, made for alumni to revisit their school.
