@@ -609,9 +609,10 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 <script id="album" type="application/json"></script>
 
 <script>
-(async()=>{const CDN='';
+(async()=>{const bases=['https://cdn.jsdmirror.cn/gh/2019075977-blip/gaoanzerz@main/','https://cdn.jsdmirror.com/gh/2019075977-blip/gaoanzerz@main/','https://cdn.jsdelivr.net/gh/2019075977-blip/gaoanzerz@main/',''];
+const race=path=>Promise.any(bases.map(async b=>{const r=await fetch(b+path);if(!r.ok)throw 0;return r.text();}));
 const files=[['canopyData','data/canopy.txt'],['finishMaps','data/finish.txt']];
-await Promise.all(files.map(async([id,url])=>{try{document.getElementById(id).textContent=await (await fetch(CDN+url)).text();}catch(e){document.getElementById(id).textContent=await (await fetch(url)).text();}}));
-for(const src of [CDN+'data/app0.js',CDN+'data/app1.js']){await new Promise((res,rej)=>{const sc=document.createElement('script');sc.src=src;sc.onload=res;sc.onerror=rej;document.body.appendChild(sc);});}
+await Promise.all(files.map(async([id,url])=>{document.getElementById(id).textContent=await race(url);}));
+for(const src of ['data/app0.js','data/app1.js']){const code=await race(src);const sc=document.createElement('script');sc.textContent=code;document.body.appendChild(sc);}
 })();
 </script></body></html>
