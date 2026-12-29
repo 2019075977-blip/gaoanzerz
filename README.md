@@ -15,7 +15,7 @@ An interactive 3D recreation of the new campus of Gaoan No.2 Middle School (Jian
 - **Game** · Download `default.html` and open it in a WebGL 2 browser. The offline file includes the photo album. On the hosted version, photos load when you open them.
 - **Blender** · Open `default.blend` in Blender 5.2.6 LTS or a compatible version. Images and fonts are packed. Frame 1 shows the campus. Frames 13–14 show the inscriptions, frames 15–18 show Class 14 and frame 19 shows the new wall up close.
 
-[All releases](https://github.com/2019075977-blip/gaoanzerz/releases) · [Cloudflare Pages mirror](https://gaoanerzhong.pages.dev/)
+[All releases](https://github.com/2019075977-blip/gaoanzerz/releases) · [Earlier Cloudflare site · 旧版入口](https://gaoanerzhong.pages.dev/)
 
 ## About
 
